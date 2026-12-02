@@ -1,6 +1,6 @@
 # Avfall Sør for Home Assistant
 
-![Avfall Sør](./brand/icon.png)
+![Avfall Sør](./custom_components/avfallsor/brand/icon.png)
 
 En uoffisiell Home Assistant-integrasjon som viser kommende tømmedager for adresser i Avfall Sørs renovasjonsområde. Integrasjonen henter data direkte fra Avfall Sørs JSON-API, uten HTML-parsing eller behov for API-nøkkel.
 

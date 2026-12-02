@@ -9,6 +9,6 @@
     "@turbokongen"
   ],
   "requirements": [],
-  "version": "0.0.18",
+  "version": "0.0.19",
   "iot_class": "cloud_polling"
 }

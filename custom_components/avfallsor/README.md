@@ -1,6 +1,6 @@
 # Avfall Sør for Home Assistant
 
-![Avfall Sør](custom_components/avfallsor/brand/icon.png)
+![Avfall Sør](./brand/icon.png)
 
 En uoffisiell Home Assistant-integrasjon som viser kommende tømmedager for adresser i Avfall Sørs renovasjonsområde. Integrasjonen henter data direkte fra Avfall Sørs JSON-API, uten HTML-parsing eller behov for API-nøkkel.
 
@@ -26,6 +26,30 @@ Videreutviklingen tar utgangspunkt i versjon 0.0.7 av originalkoden og tilpasser
 
 ## Installasjon
 
+### Home Assistant Marketplace (anbefalt)
+
+For Home Assistant 2026.11 eller nyere:
+
+[![Åpne Avfall Sør i Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=turbokongen&repository=ha-avfallsor&category=integration)
+
+Alternativt kan du legge til repositoryet manuelt:
+
+1. Gå til **Innstillinger → Marketplace**.
+2. Velg **Legg til fra lenke** (Add from link).
+3. Oppgi `https://github.com/turbokongen/ha-avfallsor`.
+4. Koble til GitHub-kontoen din dersom du blir bedt om det.
+5. Velg **Legg til**, og velg typen **Integrasjon** dersom nødvendig.
+6. Åpne **Avfall Sør** i Marketplace og installer integrasjonen.
+7. Følg eventuelle instruksjoner om omstart, og gå til **Innstillinger → Enheter og tjenester → Legg til integrasjon** dersom oppsettet ikke åpnes automatisk.
+8. Søk etter **Avfall Sør** og fullfør konfigurasjonen.
+
+Se [offisiell Marketplace-dokumentasjon](https://www.home-assistant.io/integrations/marketplace/).
+
+### HACS (Home Assistant før 2026.11)
+
+Åpne HACS, velg menyen med tre prikker og legg til samme GitHub-adresse under **Custom repositories**, med kategorien **Integration**. Last ned integrasjonen, restart Home Assistant og legg til **Avfall Sør** under Enheter og tjenester.
+
+
 ### Manuell installasjon
 
 1. Last ned integrasjonen fra dette prosjektet.
@@ -36,7 +60,7 @@ Videreutviklingen tar utgangspunkt i versjon 0.0.7 av originalkoden og tilpasser
 6. Gå til **Innstillinger → Enheter og tjenester → Legg til integrasjon**.
 7. Søk etter **Avfall Sør**.
 
-HACS-distribusjon av denne videreutviklingen er ikke verifisert. Bruk manuell installasjon inntil videre.
+Installasjon via Marketplace og HACS er ennå ikke praktisk verifisert for denne videreutviklingen.
 
 ### Oppgradering fra tidligere versjoner
 
@@ -81,6 +105,12 @@ sensor:
 ```
 
 `street_id` kan angis i stedet for `address`. Unngå å konfigurere samme adresse både i YAML og brukergrensesnittet.
+
+## Eksempel på dashboard
+
+![Eksempel på visning av tømmedager i Home Assistant](lovelace_example/avfallsor.PNG)
+
+Bildet er et dashboardeksempel fra originalprosjektet. Entitetsnavn og utforming kan avvike i den nye versjonen.
 
 ## Sensorer
 

@@ -1,0 +1,6 @@
+{
+  "name": "Avfall Sør",
+  "homeassistant": "2026.3.0",
+  "render_readme": true,
+  "country": ["NO"]
+}

@@ -1,0 +1,89 @@
+{
+  "config": {
+    "title": "Avfall Sør",
+    "step": {
+      "user": {
+        "title": "Avfall Sør",
+        "description": "Enter a street address or GUID, or leave both fields empty to look up the address using Home Assistant’s location. Select the waste fractions you want to track.",
+        "data": {
+          "address": "Street address and municipality (optional)",
+          "street_id": "Avfall Sør property GUID (optional)",
+          "paper": "Paper and cardboard",
+          "bio": "Food waste",
+          "residual": "Residual waste",
+          "metal": "Glass and metal packaging",
+          "plastic": "Plastic packaging"
+        }
+      },
+      "edit": {
+        "title": "Avfall Sør",
+        "description": "Enter a street address or GUID, or leave both fields empty to look up the address using Home Assistant’s location. Select the waste fractions you want to track.",
+        "data": {
+          "address": "Street address and municipality (optional)",
+          "street_id": "Avfall Sør property GUID (optional)",
+          "paper": "Paper and cardboard",
+          "bio": "Food waste",
+          "residual": "Residual waste",
+          "metal": "Glass and metal packaging",
+          "plastic": "Plastic packaging"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Invalid adresse, use streetname number letter, kommunenavn",
+      "wrong_lat_lon": "Latitude and/or longtitude is outside Norway.",
+      "nothing_worked": "Failed to find the required info, provide street_id, a adresse or set lat, lon is ha config.",
+      "no_valid_settings": "No valid settings, provide street_id, a adresse or set lat, lon is ha config."
+    },
+    "abort": {
+      "already_configured": "This address is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "edit": {
+        "title": "Avfall Sør",
+        "description": "Enter a street address or GUID, or leave both fields empty to look up the address using Home Assistant’s location. Select the waste fractions you want to track.",
+        "data": {
+          "address": "Street address and municipality (optional)",
+          "street_id": "Avfall Sør property GUID (optional)",
+          "paper": "Paper and cardboard",
+          "bio": "Food waste",
+          "residual": "Residual waste",
+          "metal": "Glass and metal packaging",
+          "plastic": "Plastic packaging"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Invalid adresse, use streetname number letter, municipality",
+      "wrong_lat_lon": "Latitude and/or longtitude is outside Norway.",
+      "nothing_worked": "Failed to find the required info, provide street_id, a adresse or set lat, lon is ha config.",
+      "no_valid_settings": "No valid settings, provide street_id, a adresse or set lat, lon is ha config."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "paper": {
+        "name": "Paper and cardboard",
+        "unit_of_measurement": "days"
+      },
+      "bio": {
+        "name": "Food waste",
+        "unit_of_measurement": "days"
+      },
+      "residual": {
+        "name": "Residual waste",
+        "unit_of_measurement": "days"
+      },
+      "plastic": {
+        "name": "Plastic packaging",
+        "unit_of_measurement": "days"
+      },
+      "metal": {
+        "name": "Glass and metal packaging",
+        "unit_of_measurement": "days"
+      }
+    }
+  }
+}

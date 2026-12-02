@@ -1,0 +1,14 @@
+{
+  "domain": "avfallsor",
+  "name": "Avfall Sør",
+  "documentation": "https://github.com/turbokongen/ha-avfallsor",
+  "issue_tracker": "https://github.com/turbokongen/ha-avfallsor/issues",
+  "dependencies": [],
+  "config_flow": true,
+  "codeowners": [
+    "@turbokongen"
+  ],
+  "requirements": [],
+  "version": "0.0.18",
+  "iot_class": "cloud_polling"
+}
